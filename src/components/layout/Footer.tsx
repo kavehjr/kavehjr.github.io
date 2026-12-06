@@ -17,9 +17,7 @@ export default function Footer() {
     { href: `mailto:${socialLinks.email}`, icon: <Mail size={18} />, label: t("email") },
   ];
 
-  const year = locale === "fa"
-    ? toPersianDigits(new Date().getFullYear())
-    : new Date().getFullYear();
+  const year = locale === "fa" ? toPersianDigits(new Date().getFullYear()) : new Date().getFullYear();
 
   return (
     <footer className="relative border-neon-cyan/10 border-t bg-white/80 py-10 backdrop-blur-xl dark:bg-dark-900/80">

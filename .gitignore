@@ -34,5 +34,5 @@ yarn-error.log*
 next-env.d.ts
 
 # project assets at root (canonical copies are in public/)
-/avatar.jpg
+/avatar.png
 /Resume.md

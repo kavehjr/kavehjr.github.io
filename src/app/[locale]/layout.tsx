@@ -21,34 +21,34 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     metadataBase: new URL(BASE_URL),
     title: isFa
-      ? { default: "احمد جعفری – مهندس ارشد فرانت‌اند", template: "%s | احمد جعفری" }
-      : { default: "Ahmad Jafari – Senior Front-end Engineer", template: "%s | Ahmad Jafari" },
+      ? { default: "کاوه جعفری – مهندس ارشد فرانت‌اند", template: "%s | کاوه جعفری" }
+      : { default: "Kaveh Jafari – Senior Front-end Engineer", template: "%s | Kaveh Jafari" },
     description: isFa
       ? "مهندس فرانت‌اند با بیش از ۷ سال تجربه در ساخت اپلیکیشن‌های وب با کارایی بالا. تخصص در React، Next.js، TypeScript و معماری نرم‌افزار."
       : "Front-end Engineer with 7+ years of experience building high-performance web apps. Specializing in React, Next.js, TypeScript, and software architecture.",
     keywords: isFa
-      ? ["احمد جعفری", "مهندس فرانت‌اند", "React", "Next.js", "TypeScript", "معماری نرم‌افزار"]
-      : ["Ahmad Jafari", "Front-end Engineer", "React", "Next.js", "TypeScript", "Software Architect"],
-    authors: [{ name: "Ahmad Jafari", url: BASE_URL }],
-    creator: "Ahmad Jafari",
+      ? ["کاوه جعفری", "مهندس فرانت‌اند", "React", "Next.js", "TypeScript", "معماری نرم‌افزار"]
+      : ["Kaveh Jafari", "Front-end Engineer", "React", "Next.js", "TypeScript", "Software Architect"],
+    authors: [{ name: "Kaveh Jafari", url: BASE_URL }],
+    creator: "Kaveh Jafari",
     openGraph: {
       type: "website",
       locale: isFa ? "fa_IR" : "en_US",
       url: `${BASE_URL}/${locale}/`,
-      siteName: "Ahmad Jafari",
-      title: isFa ? "احمد جعفری – مهندس ارشد فرانت‌اند" : "Ahmad Jafari – Senior Front-end Engineer",
+      siteName: "Kaveh Jafari",
+      title: isFa ? "کاوه جعفری – مهندس ارشد فرانت‌اند" : "Kaveh Jafari – Senior Front-end Engineer",
       description: isFa
         ? "مهندس فرانت‌اند با بیش از ۷ سال تجربه در ساخت اپلیکیشن‌های وب با کارایی بالا."
         : "Front-end Engineer with 7+ years building high-performance web apps.",
-      images: [{ url: "/avatar.jpg", width: 1024, height: 1024, alt: "Ahmad Jafari" }],
+      images: [{ url: "/avatar.png", width: 1024, height: 1024, alt: "Kaveh Jafari" }],
     },
     twitter: {
       card: "summary_large_image",
-      title: isFa ? "احمد جعفری – مهندس ارشد فرانت‌اند" : "Ahmad Jafari – Senior Front-end Engineer",
+      title: isFa ? "کاوه جعفری – مهندس ارشد فرانت‌اند" : "Kaveh Jafari – Senior Front-end Engineer",
       description: isFa
         ? "مهندس فرانت‌اند · React · Next.js · TypeScript"
         : "Front-end Engineer · React · Next.js · TypeScript",
-      images: ["/avatar.jpg"],
+      images: ["/avatar.png"],
     },
     robots: { index: true, follow: true },
     alternates: {
@@ -94,13 +94,13 @@ export default async function LocaleLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Person",
-              name: "Ahmad Jafari",
+              name: "Kaveh Jafari",
               url: BASE_URL,
-              image: `${BASE_URL}/avatar.jpg`,
+              image: `${BASE_URL}/avatar.png`,
               jobTitle: "Senior Front-end Engineer",
               worksFor: { "@type": "Organization", name: "Partnerz" },
-              sameAs: ["https://github.com/jafari-dev", "https://www.linkedin.com/in/jafari-dev/"],
-              email: "a99jafari@gmail.com",
+              sameAs: ["https://github.com/kavehjr", "https://www.linkedin.com/in/kavehjr/"],
+              email: "jr.kaveh@gmail.com",
               address: {
                 "@type": "PostalAddress",
                 addressLocality: "Tehran",

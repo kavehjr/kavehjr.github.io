@@ -55,8 +55,8 @@ export default function Hero() {
               <div className="h-full w-full rounded-full bg-dark-950 p-1">
                 <div className="h-full w-full overflow-hidden rounded-full">
                   <Image
-                    src="/avatar.jpg"
-                    alt="Ahmad Jafari"
+                    src="/avatar.png"
+                    alt="Kaveh Jafari"
                     width={320}
                     height={320}
                     className="h-full w-full object-cover grayscale transition-all duration-700 hover:grayscale-0"
@@ -122,7 +122,7 @@ export default function Hero() {
             </motion.p>
             {/* CTA Buttons */}
             <motion.div variants={item} className="flex flex-wrap justify-center gap-4 lg:justify-start">
-              <NeonButton href="/AhmadJafari.pdf" download variant="primary">
+              <NeonButton href="/KavehJafari.pdf" download variant="primary">
                 <Download size={18} />
                 {t("cta_cv")}
               </NeonButton>

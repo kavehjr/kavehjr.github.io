@@ -4,7 +4,7 @@ export default function RootPage() {
     <html lang="en">
       <head>
         <meta httpEquiv="refresh" content="0; url=/en/" />
-        <title>Ahmad Jafari</title>
+        <title>Kaveh Jafari</title>
       </head>
       <body>
         <a href="/en/">Click here if not redirected automatically.</a>

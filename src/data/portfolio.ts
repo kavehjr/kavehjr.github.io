@@ -27,7 +27,14 @@ export const projects: Array<Project> = [
   {
     name: "Roobah",
     category: "FinTech",
-    stack: ["React", "TypeScript", "MobX-State-Tree", "Apollo GraphQL", "SCSS", "D3.js"],
+    stack: [
+      "React",
+      "TypeScript",
+      "MobX-State-Tree",
+      "Apollo GraphQL",
+      "SCSS",
+      "D3.js",
+    ],
     color: "cyan",
   },
   {
@@ -55,13 +62,30 @@ export const projects: Array<Project> = [
   {
     name: "Luggo",
     category: "Logistics",
-    stack: ["React", "JavaScript", "TypeScript", "Redux", "MobX", "Material UI", "Storybook"],
+    stack: [
+      "React",
+      "JavaScript",
+      "TypeScript",
+      "Redux",
+      "MobX",
+      "Material UI",
+      "Storybook",
+    ],
     color: "pink",
   },
   {
     name: "Lexian",
     category: "LegalTech",
-    stack: ["React", "TypeScript", "Emotion", "MobX", "Babel", "Webpack", "Jest", "React Testing Library"],
+    stack: [
+      "React",
+      "TypeScript",
+      "Emotion",
+      "MobX",
+      "Babel",
+      "Webpack",
+      "Jest",
+      "React Testing Library",
+    ],
     color: "orange",
   },
   {
@@ -227,22 +251,45 @@ export const skillCategories: Array<SkillCategory> = [
   },
   {
     titleKey: "cat_testing",
-    skills: ["Jest", "Vitest", "Storybook", "React Testing Library", "Cypress", "Playwright"],
+    skills: [
+      "Jest",
+      "Vitest",
+      "Storybook",
+      "React Testing Library",
+      "Cypress",
+      "Playwright",
+    ],
   },
   {
     titleKey: "cat_architecture",
-    skills: ["Micro-frontends", "Monorepo", "SOLID", "Design Patterns", "Clean Architecture", "TDD", "DDD"],
+    skills: [
+      "Micro-frontends",
+      "Monorepo",
+      "SOLID",
+      "Design Patterns",
+      "Clean Architecture",
+      "TDD",
+      "DDD",
+    ],
   },
   {
     titleKey: "cat_tools",
-    skills: ["Git", "Docker", "GitHub Actions", "GitLab CI", "Sentry", "Linux", "Shopify"],
+    skills: [
+      "Git",
+      "Docker",
+      "GitHub Actions",
+      "GitLab CI",
+      "Sentry",
+      "Linux",
+      "Shopify",
+    ],
   },
 ];
 
 export const socialLinks = {
-  github: "https://github.com/jafari-dev",
-  linkedin: "https://www.linkedin.com/in/jafari-dev/",
-  email: "a99jafari@gmail.com",
+  github: "https://github.com/kavehjr",
+  linkedin: "https://www.linkedin.com/in/kavehjr/",
+  email: "jr.kaveh@gmail.com",
   telegram: "https://t.me/AhmadJafari",
   phone: "+98 930 848 5060",
 };

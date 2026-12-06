@@ -2,9 +2,8 @@
 
 import type { CSSProperties } from "react";
 import { motion } from "framer-motion";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import SectionTitle from "@/components/ui/SectionTitle";
-import { useLocale } from "next-intl";
 import { toPersianDigits } from "@/utils/locale";
 
 // Flat-top hexagon — text sits in the full-width vertical center band.
@@ -123,7 +122,7 @@ const Y_SHIFT = 0.468;
 export default function Fun() {
   const t = useTranslations("fun");
   const locale = useLocale();
-  const locVal = (v: string) => locale === "fa" ? toPersianDigits(v) : v;
+  const locVal = (v: string) => (locale === "fa" ? toPersianDigits(v) : v);
 
   return (
     <section id="fun" className="relative overflow-hidden py-24">

@@ -11,7 +11,7 @@
     "toggle_language": "FA"
   },
   "hero": {
-    "name": "Ahmad Jafari",
+    "name": "Kaveh Jafari",
     "title": "Software Engineer",
     "subtitle": "I craft fast, scalable web applications — turning complex problems into clean, reliable products people enjoy using.",
     "cta_cv": "Download CV",
@@ -260,10 +260,10 @@
     "phone_label": "Phone",
     "telegram_label": "Telegram",
     "phone_value": "+98 930 848 5060",
-    "telegram_value": "@AhmadJafari"
+    "telegram_value": "@KavehJr"
   },
   "footer": {
-    "name": "Ahmad Jafari",
+    "name": "Kaveh Jafari",
     "rights": "All rights reserved",
     "github": "GitHub",
     "linkedin": "LinkedIn",
